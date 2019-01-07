@@ -11,7 +11,7 @@ conda install -y qt=4 pyqt=4 python=2.7 six future hdf5 h5py wxpython eigen 'cma
 conda install -yc conda-forge boost==1.63
 
 # Install the python dependencies via pip for more flexibility
-python -mpip install tqdm==4.23.4 scikit_learn\[alldeps\] scipy procrunner\>=0.6 Jinja2 pytest\>=3.1,\<3.10 orderedset mock\>=2 tabulate mrcfile matplotlib
+python -mpip install tqdm==4.23.4 scikit_learn\[alldeps\] scipy procrunner\>=0.6 Jinja2 pytest\>=3.1,\<3.10 orderedset mock\>=2 tabulate mrcfile matplotlib pillow
 ```
 Moving to a new directory, 
 ```bash
@@ -50,7 +50,7 @@ conda install -y qt=4 pyqt=4 python=2.7 six future hdf5 h5py wxpython eigen 'cma
 conda install -yc conda-forge boost==1.63
 
 # Install the python dependencies via pip for more flexibility
-python -mpip install tqdm==4.23.4 scikit_learn\[alldeps\] scipy procrunner\>=0.6 Jinja2 pytest\>=3.1,\<3.10 orderedset mock\>=2 tabulate mrcfile matplotlib
+python -mpip install tqdm==4.23.4 scikit_learn\[alldeps\] scipy procrunner\>=0.6 Jinja2 pytest\>=3.1,\<3.10 orderedset mock\>=2 tabulate mrcfile matplotlib pillow
 
 mkdir -p dist && cd dist
 git clone https://github.com/ndevenish/tbxcmake.git modules/cmake
